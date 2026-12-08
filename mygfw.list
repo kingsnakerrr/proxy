@@ -35,6 +35,34 @@ DOMAIN-SUFFIX,javdb.com
 DOMAIN-SUFFIX,jable.tv
 DOMAIN-SUFFIX,age.tv
 DOMAIN-KEYWORD,hanime1.me
+# AV视频
+DOMAIN-SUFFIX,123av.com
+DOMAIN-SUFFIX,netflav5.com
+DOMAIN-SUFFIX,javrate.com
+# AI视频
+DOMAIN-SUFFIX,huangguoai.com
+DOMAIN-SUFFIX,aigo.me
+DOMAIN-SUFFIX,chengguodj.com
+# 国产短视频
+DOMAIN-SUFFIX,bad.news
+DOMAIN-SUFFIX,51cg1.com
+DOMAIN-SUFFIX,91md.me
+DOMAIN-SUFFIX,xsijishe.net
+# 3D动漫
+DOMAIN-SUFFIX,rule34video.com
+DOMAIN-SUFFIX,avbebe.com
+# 3D漫画
+DOMAIN-SUFFIX,hitomi.jp.net
+DOMAIN-SUFFIX,wnacg.com
+DOMAIN-SUFFIX,18comic.vip
+# 小说合集
+DOMAIN-SUFFIX,alicesw.com
+DOMAIN-SUFFIX,book18.org
+DOMAIN-SUFFIX,crxs.me
+DOMAIN-SUFFIX,xbookcn.net
+# ACG 综合论坛
+DOMAIN-SUFFIX,laowang.vip
+DOMAIN-SUFFIX,south-plus.net
 
 # 杂
 DOMAIN-KEYWORD,agefans
